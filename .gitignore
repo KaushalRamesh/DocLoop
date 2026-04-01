@@ -1,0 +1,17 @@
+.DS_Store
+*.log
+logs/
+.venv/
+backend/.venv/
+backend/venv/
+backend/.tmp/
+backend/credentials.json
+backend/token.json
+node_modules/
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.env
+backend/.env
